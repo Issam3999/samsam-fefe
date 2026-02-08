@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pour Fériel</title>
+    <style>
+        body {
+            background-color: #fff5f5;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            overflow: hidden;
+        }
+
+        .container {
+            text-align: center;
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(255, 105, 135, 0.2);
+            max-width: 500px;
+            z-index: 1;
+        }
+
+        h1 {
+            color: #d63384;
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            animation: heartBeat 1.5s infinite;
+        }
+
+        p {
+            color: #555;
+            line-height: 1.6;
+            font-size: 1.1rem;
+            white-space: pre-line; /* Garde les retours à la ligne du texte */
+        }
+        
+        
+
+        .heart {
+            color: #ff4d6d;
+            font-size: 50px;
+            margin-bottom: 10px;
+        }
+
+        @keyframes heartBeat {
+            0% { transform: scale(1); }
+            14% { transform: scale(1.1); }
+            28% { transform: scale(1); }
+            42% { transform: scale(1.1); }
+            70% { transform: scale(1); }
+        }
+
+        /* Petits coeurs qui flottent en arrière-plan */
+        .bg-heart {
+            position: absolute;
+            color: rgba(255, 105, 135, 0.1);
+            font-size: 20px;
+            user-select: none;
+            z-index: 0;
+            animation: float 5s linear infinite;
+        }
+
+        @keyframes float {
+            0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <div class="heart">❤️</div>
+        <h1>Je t'aime Fériel</h1>
+        
+        <p>
+            Ma Fériel,
+            
+            Pour cette Saint-Valentin, je voulais te suprendre et te dire à quel point tu comptes pour moi et je t'aime. Alors voila un site internet fait rien que pour toi ! 
+
+            Toi comme moi on pensait pas que la fête de la musique nous aurait mené là et pourtant nous y sommes. J'espère que le mur dans lequel on "fonçait" est définitivement brisé.
+            J'aimerais tellement pouvoir être là, tout de suite, avec toi pour te dire à quel point je t'aime mais la distance la piiiiite nous oblige à devoir attendre.
+            T'es la plus belle personne que j'ai rencontré et je suis très heureux avec toi, merci pour tout.
+            Je veux être la personne qui prend soin de toi, te rassure et te protège. Tu es tout pour moi.
+            T'es ma meilleure amie, mon amoureuse, ma safe place et je te remercie pour ça. Tu m'as fais prendre conscience de ma valeur et tu as fait de mes imperfections une force.
+
+            Tu es ma plus belle histoire. Merci pour tout.
+
+            Samsamoussa le typhon
+        </p>
+        </div>
+
+    <script>
+        // Générateur de coeurs flottants
+        function createHeart() {
+            const heart = document.createElement('div');
+            heart.classList.add('bg-heart');
+            heart.innerHTML = '❤️';
+            heart.style.left = Math.random() * 100 + 'vw';
+            heart.style.animationDuration = Math.random() * 3 + 2 + 's';
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 5000);
+        }
+        setInterval(createHeart, 300);
+    </script>
+</body>
+</html>
