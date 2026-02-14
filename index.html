@@ -3,113 +3,171 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Pour Fériel</title>
+    <title>Pour Fériel ❤️</title>
     <style>
         body {
             background-color: #fff5f5;
             display: flex;
             justify-content: center;
             align-items: center;
-            height: 100vh;
+            min-height: 100vh;
             margin: 0;
             font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
-            overflow: hidden;
+            overflow-x: hidden;
+            padding: 20px;
         }
 
         .container {
-            text-align: center;
+            display: flex;
+            flex-direction: row;
+            align-items: center;
             background: white;
             padding: 40px;
-            border-radius: 20px;
-            box-shadow: 0 10px 30px rgba(255, 105, 135, 0.2);
-            max-width: 500px;
+            border-radius: 30px;
+            box-shadow: 0 15px 35px rgba(255, 105, 135, 0.2);
+            max-width: 1000px;
             z-index: 1;
+            gap: 40px;
+        }
+
+        /* Colonne pour les deux photos */
+        .photos-column {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            flex: 1;
+            min-width: 200px;
+        }
+
+        .photo-frame {
+            width: 100%;
+            background: white;
+            padding: 10px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            border: 1px solid #eee;
+            transition: transform 0.3s;
+        }
+
+        /* Petit effet penché style photo souvenir */
+        .photo-frame:nth-child(1) { transform: rotate(-3deg); }
+        .photo-frame:nth-child(2) { transform: rotate(3deg); }
+        
+        .photo-frame:hover { transform: rotate(0deg) scale(1.05); }
+
+        .photo-frame img {
+            width: 100%;
+            height: auto;
+            border-radius: 5px;
+            display: block;
+        }
+
+        .content {
+            flex: 1.5;
+            text-align: left;
+        }
+
+        /* Adaptation pour les téléphones */
+        @media (max-width: 850px) {
+            .container {
+                flex-direction: column;
+                text-align: center;
+            }
+            .photos-column {
+                flex-direction: row; /* Photos côte à côte sur mobile */
+                justify-content: center;
+            }
+            .content { text-align: center; }
+            .photo-frame { width: 140px; }
         }
 
         h1 {
             color: #d63384;
-            font-size: 2.5rem;
-            margin-bottom: 20px;
+            font-size: 2.2rem;
+            margin-bottom: 15px;
             animation: heartBeat 1.5s infinite;
         }
 
         p {
             color: #555;
             line-height: 1.6;
-            font-size: 1.1rem;
-            white-space: pre-line; /* Garde les retours à la ligne du texte */
+            font-size: 1.05rem;
+            white-space: pre-line;
         }
-        
-        
 
-        .heart {
-            color: #ff4d6d;
-            font-size: 50px;
+        .heart-icon {
+            font-size: 40px;
             margin-bottom: 10px;
         }
 
         @keyframes heartBeat {
             0% { transform: scale(1); }
-            14% { transform: scale(1.1); }
+            14% { transform: scale(1.05); }
             28% { transform: scale(1); }
-            42% { transform: scale(1.1); }
-            70% { transform: scale(1); }
         }
 
-        /* Petits coeurs qui flottent en arrière-plan */
+        /* Coeurs d'arrière-plan */
         .bg-heart {
             position: absolute;
-            color: rgba(255, 105, 135, 0.1);
-            font-size: 20px;
+            color: rgba(255, 105, 135, 0.2);
             user-select: none;
             z-index: 0;
-            animation: float 5s linear infinite;
+            pointer-events: none;
+            animation: float linear infinite;
         }
 
         @keyframes float {
-            0% { transform: translateY(100vh) rotate(0deg); opacity: 1; }
-            100% { transform: translateY(-10vh) rotate(360deg); opacity: 0; }
+            0% { transform: translateY(110vh) rotate(0deg); opacity: 1; }
+            100% { transform: translateY(-20vh) rotate(360deg); opacity: 0; }
         }
     </style>
 </head>
 <body>
 
     <div class="container">
-        <div class="heart">❤️</div>
-        <h1>Je t'aime Fériel</h1>
-        
-        <p>
-            Ma Fériel,
-            
-            Pour cette Saint-Valentin, je voulais te suprendre et te dire à quel point tu comptes pour moi et je t'aime. Alors voila un site internet fait rien que pour toi ! 
-
-            Toi comme moi on pensait pas que la fête de la musique nous aurait mené là et pourtant nous y sommes. J'espère que le mur dans lequel on "fonçait" est définitivement brisé.
-            J'aimerais tellement pouvoir être là, tout de suite, avec toi pour te dire à quel point je t'aime mais la distance la piiiiite nous oblige à devoir attendre.
-            T'es la plus belle personne que j'ai rencontré et je suis très heureux avec toi, merci pour tout.
-            Je veux être la personne qui prend soin de toi, te rassure et te protège. Tu es tout pour moi.
-            T'es ma meilleure amie, mon amoureuse, ma safe place et je te remercie pour ça. Tu m'as fais prendre conscience de ma valeur et tu as fait de mes imperfections une force.
-
-            Tu es ma plus belle histoire. Merci pour tout.
-
-            Samsamoussa le typhon
-        </p>
+        <div class="photos-column">
+            <div class="photo-frame">
+                <img src="fefe1.jpg" alt="Photo 1">
+            </div>
+            <div class="photo-frame">
+                <img src="fefe2.jpg" alt="Photo 2">
+            </div>
         </div>
 
+        <div class="content">
+            <div class="heart-icon">❤️</div>
+            <h1>Je t'aime Fériel</h1>
+            <p>
+                Ma Fériel,
+                
+                Pour cette Saint-Valentin, je voulais te surprendre et te dire à quel point tu comptes pour moi. Alors voilà un site internet fait rien que pour toi ! 
+
+                Toi comme moi on ne pensait pas que la fête de la musique nous aurait menés là, et pourtant nous y sommes. J'espère que le mur dans lequel on "fonçait" est définitivement brisé.
+                J'aimerais tellement pouvoir être là, tout de suite, avec toi, mais la distance la piiiiite nous oblige à attendre.
+                T'es la plus belle personne que j'ai rencontrée et je suis très heureux avec toi, merci pour tout.
+                Je veux être la personne qui prend soin de toi, te rassure et te protège. Tu es tout pour moi.
+                T'es ma meilleure amie, mon amoureuse, ma safe place. Tu m'as fait prendre conscience de ma valeur et tu as fait de mes imperfections une force.
+
+                Tu es ma plus belle histoire. Merci pour tout.
+
+                Samsamoussa le typhon
+            </p>
+        </div>
+    </div>
+
     <script>
-        // Générateur de coeurs flottants
         function createHeart() {
             const heart = document.createElement('div');
             heart.classList.add('bg-heart');
-            heart.innerHTML = '❤️';
+            const types = ['❤️', '💖', '💕', '💗', '🌸', '✨'];
+            heart.innerHTML = types[Math.floor(Math.random() * types.length)];
             heart.style.left = Math.random() * 100 + 'vw';
-            heart.style.animationDuration = Math.random() * 3 + 2 + 's';
+            heart.style.fontSize = Math.random() * 20 + 15 + 'px';
+            heart.style.animationDuration = Math.random() * 3 + 4 + 's';
             document.body.appendChild(heart);
-
-            setTimeout(() => {
-                heart.remove();
-            }, 5000);
+            setTimeout(() => { heart.remove(); }, 6000);
         }
-        setInterval(createHeart, 300);
+        setInterval(createHeart, 150); // Encore plus de coeurs !
     </script>
 </body>
 </html>
